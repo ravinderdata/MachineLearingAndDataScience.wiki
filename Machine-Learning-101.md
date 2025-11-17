@@ -1,4 +1,4 @@
-What is achine learning??
+What is machine learning??
 
 How to describe a computer??
 what is a cat?
@@ -16,7 +16,7 @@ General AI: Like human which has multiple things.
 
 Machine Leaning: Subset of AI. Science of getting computer to act without us to program everything.
 Deep Learning: One of the techniques to implement ML.
-Data science:
+Data science: Many common things between both.
 
 
 
